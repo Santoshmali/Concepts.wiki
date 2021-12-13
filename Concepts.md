@@ -38,4 +38,9 @@ https://azure.microsoft.com/en-in/blog/azure-pipelines-is-the-ci-cd-solution-for
 
 # Kubernetes
 
+[Kubernetes](https://kubernetes.io/), also known as K8s, is an open-source system for automating deployment, scaling, and management of containerized applications.
 
+
+References:
+
+[kubernetes-basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
