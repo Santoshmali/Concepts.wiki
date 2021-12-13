@@ -8,6 +8,8 @@ Continuous Delivery (CD) is the process to build, test, configure, and deploy fr
 **Tools:**
 [GitHub Actions](https://docs.github.com/en/actions), [Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/)
 
+**Sample:**
+[Azure Pipelines](https://github.com/Santoshmali/Concepts/wiki/Azure-Pipelines)
 
 **References:**
 
