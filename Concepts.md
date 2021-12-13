@@ -13,11 +13,5 @@ Continuous Delivery (CD) is the process to build, test, configure, and deploy fr
 
 https://azure.microsoft.com/en-in/blog/azure-pipelines-is-the-ci-cd-solution-for-any-language-any-platform-any-cloud/
 
-https://docs.microsoft.com/en-us/devops/develop/what-is-continuous-integration
 
-https://docs.microsoft.com/en-us/devops/deliver/what-is-continuous-delivery
-
-https://azure.microsoft.com/en-us/services/devops/pipelines/
-
-https://docs.github.com/en/actions
 
