@@ -42,6 +42,8 @@ https://azure.microsoft.com/en-in/blog/azure-pipelines-is-the-ci-cd-solution-for
 
 [Azure Kubernetes Services Tutorial](https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app)
 
+[Learn AKS](https://docs.microsoft.com/en-us/learn/paths/intro-to-kubernetes-on-azure/)
+
 References:
 
 [kubernetes-basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
