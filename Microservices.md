@@ -1,1 +1,3 @@
 [mslearn-microservices-architecture](https://github.com/MicrosoftDocs/mslearn-microservices-architecture)
+
+[https://docs.microsoft.com/en-us/learn/modules/microservices-architecture/1-introduction](https://docs.microsoft.com/en-us/learn/modules/microservices-architecture/1-introduction)
