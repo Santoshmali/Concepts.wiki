@@ -1,3 +1,5 @@
+[https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices](https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices)
+
 [https://docs.microsoft.com/en-us/azure/architecture/microservices/](https://docs.microsoft.com/en-us/azure/architecture/microservices/)
 
 [mslearn-microservices-architecture](https://github.com/MicrosoftDocs/mslearn-microservices-architecture)
