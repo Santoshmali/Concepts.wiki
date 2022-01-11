@@ -13,6 +13,9 @@
 
 **API Gateway**. The API gateway is the entry point for clients. Instead of calling services directly, clients call the API gateway, which forwards the call to the appropriate services on the back end.
 
+***
+
+
 [https://docs.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication](https://docs.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication)
 
 ![https://github.com/Santoshmali/Concepts/blob/main/interservice_communication.png](https://github.com/Santoshmali/Concepts/blob/main/interservice_communication.png)
