@@ -3,6 +3,10 @@
 
 ![https://github.com/Santoshmali/Concepts/blob/main/microservices.png](https://github.com/Santoshmali/Concepts/blob/main/microservices.png)
 
+[https://docs.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication](https://docs.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication)
+
+![https://github.com/Santoshmali/Concepts/blob/main/interservice_communication.png](https://github.com/Santoshmali/Concepts/blob/main/interservice_communication.png)
+
 [NServiceBus](https://docs.particular.net/tutorials/quickstart/)
 
 [https://docs.microsoft.com/en-us/azure/architecture/microservices/](https://docs.microsoft.com/en-us/azure/architecture/microservices/)
