@@ -9,11 +9,9 @@
 
 * Services can be deployed independently. A team can update an existing service without rebuilding and redeploying the entire application.
 
-* Services are responsible for persisting their own data or external state. This differs from the traditional model, where a separate data layer handles data persistence.
+**Management/orchestration**. This component is responsible for placing services on nodes, identifying failures, rebalancing services across nodes, and so forth. Typically this component is an off-the-shelf technology such as Kubernetes, rather than something custom built.
 
-* Services communicate with each other by using well-defined APIs. Internal implementation details of each service are hidden from other services.
-
-* Supports polyglot programming. For example, services don't need to share the same technology stack, libraries, or frameworks.
+**API Gateway**. The API gateway is the entry point for clients. Instead of calling services directly, clients call the API gateway, which forwards the call to the appropriate services on the back end.
 
 [https://docs.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication](https://docs.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication)
 
