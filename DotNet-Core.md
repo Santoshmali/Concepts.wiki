@@ -5,3 +5,10 @@ The request handling pipeline is composed as a series of middleware components. 
 
 
 ![https://github.com/Santoshmali/Concepts/blob/main/middleware.png](https://github.com/Santoshmali/Concepts/blob/main/middleware.png)
+
+HOST:
+Host.CreateDefaultBuilder() configures a set of default options, like
+* Use Kestrel as the web server and enable IIS integration
+* Middleware components
+* Logging
+* Dependency injection (DI) services
