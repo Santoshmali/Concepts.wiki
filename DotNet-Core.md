@@ -6,9 +6,12 @@ The request handling pipeline is composed as a series of middleware components. 
 
 ![https://github.com/Santoshmali/Concepts/blob/main/middleware.png](https://github.com/Santoshmali/Concepts/blob/main/middleware.png)
 
-HOST:
+**HOST**:
 Host.CreateDefaultBuilder() configures a set of default options, like
 * Use Kestrel as the web server and enable IIS integration
 * Middleware components
 * Logging
 * Dependency injection (DI) services
+
+**Web Server**:
+An ASP.NET Core app runs with an **in-process HTTP server** implementation. **Kestrel server is the default**, cross-platform HTTP server implementation.
