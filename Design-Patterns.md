@@ -2,18 +2,17 @@
 
 The factory pattern "**_Define an interface_** for creating an object, but let the subclasses decide which class to instantiate. The Factory method lets a class defer instantiation to subclasses.
 
+***
+
 
 **Abstract Factory pattern**
 
 The abstract factory pattern "**_Provide an interface_** for creating families of related or dependent objects without specifying their concrete classes".
 
+***
+
 
 **Adapter Pattern**
 
 An adapter helps two incompatible interfaces to work together.
-
-
-
-
-
 
