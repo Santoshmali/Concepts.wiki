@@ -7,12 +7,12 @@ The factory pattern "**_Define an interface_** for creating an object, but let t
 
 **Abstract Factory pattern**
 
-The abstract factory pattern "**_Provide an interface_** for creating families of related or dependent objects without specifying their concrete classes".
+The abstract factory pattern **_Provide an interface_** for creating families of related or dependent objects without specifying their concrete classes".
 
 ***
 
 
 **Adapter Pattern**
 
-An adapter helps two **_incompatible _**interfaces to work together.
+An adapter helps two **_incompatible _** interfaces to work together.
 
