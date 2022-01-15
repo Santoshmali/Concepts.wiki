@@ -14,5 +14,5 @@ The abstract factory pattern "**_Provide an interface_** for creating families o
 
 **Adapter Pattern**
 
-An adapter helps two incompatible interfaces to work together.
+An adapter helps two **_incompatible _**interfaces to work together.
 
