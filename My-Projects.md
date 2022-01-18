@@ -1,2 +1,7 @@
-Deceased Person Assets Processing System 
+
+**Architecture style**: N-Layered
+
+![https://github.com/Santoshmali/Concepts/blob/main/estate.png](https://github.com/Santoshmali/Concepts/blob/main/estate.png)
+
+
 
