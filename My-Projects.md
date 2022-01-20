@@ -10,8 +10,7 @@
 
 **Architecture style**: Microservices
 
-![https://github.com/Santoshmali/Concepts/blob/main/document_processing.png](https://github.com/Santoshmali/Concepts/blob/main/document_processing.png)
-
+![https://github.com/Santoshmali/Concepts/blob/main/documentprocessing.png](https://github.com/Santoshmali/Concepts/blob/main/documentprocessing.png)
 
 ***
 
