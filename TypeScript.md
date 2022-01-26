@@ -5,7 +5,13 @@ To run TypeScript in a browser, it needs to be transpiled into JavaScript with t
 
 https://medium.com/geekculture/typescript-vs-javascript-e5af7ab5a331
 
+## Transpiler
+Transpilers, or source-to-source compilers, are tools that read source code written in one programming language and produce the equivalent code in another language. Languages you write that transpile to JavaScript are often called compile-to-JS languages, and are said to target JavaScript.
+
+
 ## Babel
+Babel is the dominant JavaScript transpiler with hundreds of plugins to transform or polyfill your JavaScript code in whatever ways you want before running in a host environment.
+
 Babel is a JavaScript compiler.
 
 Babel is a toolchain that is mainly used to convert ECMAScript 2015+ code into a backwards compatible version of JavaScript in current and older browsers or environments. 
