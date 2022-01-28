@@ -14,6 +14,15 @@
 
 ***
 
+# Portfolio Balancing
+
+**Architecture style**: N-Tier
+
+![https://github.com/Santoshmali/Concepts/blob/main/rebalancer.png](https://github.com/Santoshmali/Concepts/blob/main/rebalancer.png)
+
+
+
+
 
 
 
