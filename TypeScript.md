@@ -3,7 +3,7 @@ TypeScript is a language that is a superset of JavaScript. JavaScript syntax is 
 
 To run TypeScript in a browser, it needs to be transpiled into JavaScript with the TypeScript compiler (tsc). In this case, tsc creates a new .js file based on the .ts code, which you can use any way you could use a JavaScript file
 
-https://medium.com/geekculture/typescript-vs-javascript-e5af7ab5a331
+https://www.typescriptlang.org/docs/
 
 ## Transpiler
 Transpilers, or source-to-source compilers, are tools that read source code written in one programming language and produce the equivalent code in another language. Languages you write that transpile to JavaScript are often called compile-to-JS languages, and are said to target JavaScript.
