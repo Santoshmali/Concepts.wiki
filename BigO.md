@@ -1,0 +1,1 @@
+Everything is mentioned at https://www.bigocheatsheet.com/
