@@ -6,6 +6,8 @@ It might be possible that "XYZ" can be found at first entry, which means search 
 
 But Big O notation always focuses on worst case scenario.
 
+https://www.freecodecamp.org/news/big-o-notation-explained-with-examples/
+
 
 ![https://github.com/Santoshmali/Concepts/blob/main/bigOChart.png](https://github.com/Santoshmali/Concepts/blob/main/bigOChart.png)
 
