@@ -8,6 +8,17 @@ But Big O notation always focuses on worst case scenario.
 
 https://www.freecodecamp.org/news/big-o-notation-explained-with-examples/
 
+## Log(n):
+**Example**: 
+How many times must a base of 20 be multiplied by itself to get 8,000? The answer is 3 (8000 = 20 × 20 × 20). 
+So the logarithm base 20 of 8,000 is 3. It’s represented using a subscript (small number) to the lower right of the base number. So the statement would be log20(8,000) = 3.
+
+log20(400) is like asking “How many 20s do we multiply to get 400? which is 2(20 * 20). So log20(400) = 2
+
+## Binary logarithm:
+In computer science when we say log n of we always assume that the base is 2 assume that we’re dealing with what’s called the binary logarithm, which is a logarithm base 2. 
+
+log(n) == log2(n)
 
 ![https://github.com/Santoshmali/Concepts/blob/main/bigOChart.png](https://github.com/Santoshmali/Concepts/blob/main/bigOChart.png)
 
