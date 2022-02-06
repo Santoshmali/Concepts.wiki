@@ -20,6 +20,14 @@ In computer science when we say log n of we always assume that the base is 2 ass
 
 log(n) == log2(n)
 
+## Searching Algorithms:
+
+
+https://www.geeksforgeeks.org/searching-algorithms/
+
+***
+
+
 ![https://github.com/Santoshmali/Concepts/blob/main/bigOChart.png](https://github.com/Santoshmali/Concepts/blob/main/bigOChart.png)
 
 Everything is mentioned at https://www.bigocheatsheet.com/
