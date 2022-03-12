@@ -27,3 +27,11 @@ https://babeljs.io/docs/en/
 
 ## A Static Type Checker
 Detecting errors in code without running it is referred to as static checking. Determining what’s an error and what’s not based on the kinds of values being operated on is known as static type checking.
+
+## Union Types
+A union type is a type formed from two or more other types, representing values that may be any one of those types.
+function printId(id: number | string) {
+  console.log("Your ID is: " + id);
+}
+https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#union-types
+
