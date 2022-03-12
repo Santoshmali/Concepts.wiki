@@ -30,8 +30,12 @@ Detecting errors in code without running it is referred to as static checking. D
 
 ## Union Types
 A union type is a type formed from two or more other types, representing values that may be any one of those types.
+
 function printId(id: number | string) {
+
   console.log("Your ID is: " + id);
+
 }
+
 https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#union-types
 
