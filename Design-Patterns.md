@@ -2,6 +2,8 @@
 
 The factory pattern "**_Define an interface_** for creating an object, but let the subclasses decide which class to instantiate. The Factory method lets a class defer instantiation to subclasses.
 
+![https://github.com/Santoshmali/Concepts/blob/main/factory.png](https://github.com/Santoshmali/Concepts/blob/main/factory.png)
+
 ***
 
 
