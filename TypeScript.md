@@ -39,3 +39,9 @@ function printId(id: number | string) {
 
 https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#union-types
 
+
+## null Vs undefined
+
+Both are primitive values in JavaScript
+
+
