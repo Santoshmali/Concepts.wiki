@@ -23,6 +23,8 @@ The abstract factory pattern **_Provide an interface_** for creating families of
 
 Strategy pattern **_defines family of algorithms_** , encapsulates each one, and makes them interchangeable. The Strategy Design Pattern is used when we have multiple algorithms/solutions for a specific task and the _**client decides**_ the actual implementation to be used at runtime.
 
+![https://github.com/Santoshmali/Concepts/blob/main/strategy.png](https://github.com/Santoshmali/Concepts/blob/main/strategy.png)
+
 ***
 
 **Adapter Pattern**
