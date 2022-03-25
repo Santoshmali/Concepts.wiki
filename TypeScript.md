@@ -42,6 +42,13 @@ https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#union-types
 
 ## null Vs undefined
 
-Both are primitive values in JavaScript
+Both are primitive values in JavaScript,
+Example:
+
+let x;          //undefined
+let y = null;   //null
+
+So when variable is not yet initialized its "**undefined**" and if its initialized with null value then its "null".
+
 
 
