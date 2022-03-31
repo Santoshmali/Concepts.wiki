@@ -9,5 +9,8 @@ Principle says class should be open for extension and closed for modification. W
 
 
 ## L: Liskov substitution Principle (LSP)
+
+We should be able to use any derived class instead of a parent class that is **derived class must be substitutable for its base class** .
+
 ## I: Interface Segregation Principle (ISP)
 ## D: Dependency Inversion Principle (DIP)
