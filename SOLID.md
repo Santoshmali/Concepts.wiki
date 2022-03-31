@@ -5,7 +5,7 @@ There should be only one reason to change module code. This means that every cla
 
 ## O: Open closed Principle (OCP)
 
-Principle says class should be open for extension and closed for modification. We should design our module/class in such a way that the new functionality can be added for example virtual methods or inheritance. It should be closed for modification means it should not be modified until we find bug in code.
+Principle says class should be open for extension and closed for modification. We should design our module/class in such a way that the new functionality can be added for **example virtual methods or inheritance** . It should be closed for modification means** it should not be modified until we find bug in code** .
 
 
 ## L: Liskov substitution Principle (LSP)
