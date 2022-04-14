@@ -14,6 +14,8 @@ A **function app** provides an execution context in Azure in which your function
 
 **Binding** to a function is a way of declaratively connecting another resource to the function; bindings may be connected as input bindings, output bindings, or both. **Data from bindings** is provided to the function **as parameters** .
 
+The **function.json** file defines the function's trigger, bindings, and other configuration settings
+
 
 https://docs.microsoft.com/en-us/learn/paths/implement-azure-functions/
 
