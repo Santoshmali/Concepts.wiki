@@ -5,7 +5,7 @@ Azure Functions lets you develop serverless applications on Microsoft Azure. Azu
 Azure Functions supports **triggers** , which are ways to **start execution of your code** , and **bindings** , which are ways to simplify **coding for** input and output data.
 
 
-On any plan, a function app **requires ** a general Azure **Storage account** , **which supports Azure Blob, Queue, Files, and Table storage** . This is because Functions relies on Azure Storage for operations such as managing triggers and logging function executions.
+On any plan, a function app **requires** a general Azure **Storage account** , **which supports Azure Blob, Queue, Files, and Table storage** . This is because Functions relies on Azure Storage for operations such as managing triggers and logging function executions.
 
 
 https://docs.microsoft.com/en-us/learn/paths/implement-azure-functions/
