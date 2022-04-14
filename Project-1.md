@@ -24,7 +24,9 @@ https://docs.microsoft.com/en-us/learn/paths/implement-azure-functions/
 
 https://docs.microsoft.com/en-us/learn/modules/develop-azure-functions/
 
-Hosting Options: https://docs.microsoft.com/en-us/learn/modules/explore-azure-functions/3-compare-azure-functions-hosting-options
+**Hosting Options:** https://docs.microsoft.com/en-us/learn/modules/explore-azure-functions/3-compare-azure-functions-hosting-options
+
+**Durable-functions:** https://docs.microsoft.com/en-us/learn/modules/implement-durable-functions/2-durable-functions-overview
 
 
 
