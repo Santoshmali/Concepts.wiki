@@ -7,6 +7,8 @@ Azure Functions supports **triggers** , which are ways to **start execution of y
 
 On any plan, a function app **requires** a general Azure **Storage account** , **which supports Azure Blob, Queue, Files, and Table storage** . This is because Functions relies on Azure Storage for operations such as managing triggers and logging function executions.
 
+A **function app** provides an execution context in Azure in which your functions run. A function app is comprised of **one or more individual functions** that are managed, deployed, and scaled together.
+
 
 https://docs.microsoft.com/en-us/learn/paths/implement-azure-functions/
 
