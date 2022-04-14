@@ -17,6 +17,9 @@ A **function app** provides an execution context in Azure in which your function
 The **function.json** file defines the function's trigger, bindings, and other configuration settings. Every function **has one and only one trigger** . 
 
 
+**Durable Functions** is an extension of Azure Functions that lets you write **stateful functions** in a serverless compute environment.
+
+
 https://docs.microsoft.com/en-us/learn/paths/implement-azure-functions/
 
 https://docs.microsoft.com/en-us/learn/modules/develop-azure-functions/
