@@ -6,4 +6,5 @@ Azure Functions supports **triggers** , which are ways to **start execution of y
 
 
 https://docs.microsoft.com/en-us/learn/paths/implement-azure-functions/
+Hosting Options: https://docs.microsoft.com/en-us/learn/modules/explore-azure-functions/3-compare-azure-functions-hosting-options
 
