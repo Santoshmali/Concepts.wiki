@@ -19,6 +19,12 @@ No
 
 ## How much it costs?:
 
+https://azure.microsoft.com/en-us/pricing/details/functions/
+
+1. Consumption plan: ₹15.197 per million executions
+2. Premium plan: vCPU: ₹13.524663 vCPU/hour
+3. Azure App Service plan
+
 
 
 # Azure Data Factory
