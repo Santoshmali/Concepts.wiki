@@ -6,6 +6,8 @@ https://revdebug.com/blog/what-are-azure-functions
 
 https://azure.microsoft.com/en-us/services/functions/#overview
 
+https://docs.microsoft.com/en-us/learn/modules/create-serverless-logic-with-azure-functions/2-decide-if-serverless-computing-is-right-for-your-business-need
+
 https://docs.microsoft.com/en-us/learn/modules/create-serverless-logic-with-azure-functions/
 
 https://docs.microsoft.com/en-us/learn/modules/execute-azure-function-with-triggers/2-determine-best-trigger
