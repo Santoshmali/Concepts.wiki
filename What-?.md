@@ -28,6 +28,10 @@ https://azure.microsoft.com/en-us/pricing/details/functions/
 3. Azure App Service plan
 
 
+# Important
+
+![https://github.com/Santoshmali/Concepts/blob/main/trigger_Types.png](https://github.com/Santoshmali/Concepts/blob/main/trigger_Types.png)
+
 
 # Azure Data Factory
 
