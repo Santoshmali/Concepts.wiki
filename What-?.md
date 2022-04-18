@@ -4,6 +4,8 @@ Generally speaking, Azure Functions are _**better suited**_ for **_parts of your
 
 https://revdebug.com/blog/what-are-azure-functions/
 
+https://azure.microsoft.com/en-us/services/functions/#overview
+
 ## Where You Used?:
 
 No
