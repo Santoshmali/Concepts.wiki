@@ -17,6 +17,9 @@ No
 * Computing backend calculations
 
 
+## How much it costs?:
+
+
 
 # Azure Data Factory
 
