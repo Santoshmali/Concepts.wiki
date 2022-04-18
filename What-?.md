@@ -12,6 +12,8 @@ https://docs.microsoft.com/en-us/learn/modules/create-serverless-logic-with-azur
 
 https://docs.microsoft.com/en-us/learn/modules/execute-azure-function-with-triggers/2-determine-best-trigger
 
+https://docs.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings?tabs=csharp
+
 
 
 ## Where You Used?:
