@@ -43,6 +43,10 @@ https://azure.microsoft.com/en-us/pricing/details/functions/
 
 # Azure Data Factory
 
+Microsoft Azure Data Factory is a fully managed, serverless data integration service. It **enables** you to **visually integrate data sources** .
+
+https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-data-factory/
+
 ## Where You Used?:
 ## Where it can be used?:
 
