@@ -10,6 +10,10 @@ No
 
 ## Where it can be used?:
 
+* Reminders and notifications
+* File processing
+* Computing backend calculations
+
 
 
 # Azure Data Factory
