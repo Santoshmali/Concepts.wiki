@@ -36,7 +36,7 @@ https://azure.microsoft.com/en-us/pricing/details/functions/
 
 # Important
 
-![https://github.com/Santoshmali/Concepts/blob/main/trigger_Types.png](https://github.com/Santoshmali/Concepts/blob/main/trigger_Types.png)
+![https://github.com/Santoshmali/Concepts/blob/main/trigger_Types1.png](https://github.com/Santoshmali/Concepts/blob/main/trigger_Types1.png)
 
 
 # Azure Data Factory
