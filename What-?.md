@@ -57,6 +57,10 @@ https://docs.microsoft.com/en-us/learn/modules/data-integration-azure-data-facto
 
 # Azure Cosmos DB
 
+Azure Cosmos DB is a fully managed **NoSQL database service** for modern app development.
+
+https://azure.microsoft.com/en-us/services/cosmos-db/#overview
+
 ## Where You Used?:
 ## Where it can be used?:
 
