@@ -33,3 +33,6 @@ https://docs.microsoft.com/en-us/learn/modules/develop-azure-functions/
 # Azure Functions vs Azure Logic Apps vs Azure WebJobs
 
 
+
+# Azure Data Factory
+
