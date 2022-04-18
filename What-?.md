@@ -49,6 +49,8 @@ https://databricks.com/glossary/extract-transform-load
 
 https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-data-factory/2-what-is-azure-data-factory
 
+https://docs.microsoft.com/en-us/learn/modules/data-integration-azure-data-factory/2-understand
+
 ## Where You Used?:
 ## Where it can be used?:
 
