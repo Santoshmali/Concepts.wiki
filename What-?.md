@@ -45,7 +45,7 @@ https://azure.microsoft.com/en-us/pricing/details/functions/
 
 Microsoft Azure Data Factory is a fully managed, serverless data integration service. It **enables** you to **visually integrate data sources** . Azure Data Factory is a cloud-based ETL ( **Extract Transform Load** )
 
-https://databricks.com/glossary/extract-transform-load#:~:text=ETL%2C%20which%20stands%20for%20extract,downstream%20to%20solve%20business%20problems.
+https://databricks.com/glossary/extract-transform-load
 
 https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-data-factory/
 
