@@ -2,7 +2,9 @@
 
 Generally speaking, Azure Functions are _**better suited**_ for **_parts of your app_** that **can be executed as separate processes** , often run multiple times in parallel, triggered by specific events that could require rapid scaling from time to time.
 
-https://revdebug.com/blog/what-are-azure-functions/
+https://revdebug.com/blog/what-are-azure-functions
+
+https://docs.microsoft.com/en-us/learn/modules/execute-azure-function-with-triggers/2-determine-best-trigger
 
 https://azure.microsoft.com/en-us/services/functions/#overview
 
