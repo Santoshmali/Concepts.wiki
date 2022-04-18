@@ -1,5 +1,7 @@
 # Azure Functions
 
+Generally speaking, Azure Functions are better suited for parts of your app that can be executed as separate processes, often run multiple times in parallel, triggered by specific events that could require rapid scaling from time to time.
+
 ## Where You Used?:
 ## Where it can be used?:
 
