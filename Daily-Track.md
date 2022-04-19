@@ -73,6 +73,8 @@ While there are many NoSQL data models, four broad data model families are commo
 
 Azure Cosmos DB is a **fast** and **fully** managed **NoSQL database service** for modern app development. 
 
+https://azure.microsoft.com/en-us/services/cosmos-db/developer-resources
+
 https://azure.microsoft.com/en-us/services/cosmos-db/#overview
 
 ## Where You Used?:
