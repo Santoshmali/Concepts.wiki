@@ -17,6 +17,10 @@ While there are many NoSQL data models, four broad data model families are commo
 
 Azure Cosmos DB is a **fast** and **fully** managed **NoSQL database service** for modern app development. 
 
+As a fast NoSQL database with a flexible API, Azure Cosmos DB SQL API is **well suited for high-performance applications** with global ambition. Speed and flexibility makes Azure **Cosmos DB SQL API great for** **_web, retail, IoT, gaming, and mobile applications_** that require flexibility, low response time, and transactions at massive volume or velocity.
+
+
+
 https://azure.microsoft.com/en-us/services/cosmos-db/developer-resources
 
 https://azure.microsoft.com/en-us/services/cosmos-db/#overview
