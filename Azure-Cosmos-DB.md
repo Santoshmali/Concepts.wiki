@@ -19,6 +19,13 @@ Azure Cosmos DB is a **fast** and **fully** managed **NoSQL database service** f
 
 As a fast NoSQL database with a flexible API, Azure Cosmos DB SQL API is **well suited for high-performance applications** with global ambition. Speed and flexibility makes Azure **Cosmos DB SQL API great for** **_web, retail, IoT, gaming, and mobile applications_** that require flexibility, low response time, and transactions at massive volume or velocity.
 
+An Azure Cosmos DB SQL API account is composed of a basic hierarchy of resources that include:
+
+* An account
+* One or more databases
+* One or more containers
+* Many items
+
 
 
 https://azure.microsoft.com/en-us/services/cosmos-db/developer-resources
