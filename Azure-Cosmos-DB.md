@@ -29,5 +29,7 @@ https://docs.microsoft.com/en-us/learn/modules/introduction-to-azure-cosmos-db-s
 
 https://docs.microsoft.com/en-us/azure/cosmos-db/partitioning-overview
 
+https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/2-explore-resources
+
 ## Where You Used?:
 ## Where it can be used?:
