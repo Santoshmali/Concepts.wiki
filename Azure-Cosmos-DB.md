@@ -42,5 +42,7 @@ https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/2-exp
 
 https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/4-exercise-create-account
 
+https://docs.microsoft.com/en-us/learn/modules/use-azure-cosmos-db-sql-api-sdk/7-exercise-connect-to
+
 ## Where You Used?:
 ## Where it can be used?:
