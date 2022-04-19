@@ -77,6 +77,8 @@ https://azure.microsoft.com/en-us/services/cosmos-db/developer-resources
 
 https://azure.microsoft.com/en-us/services/cosmos-db/#overview
 
+https://docs.microsoft.com/en-us/learn/modules/introduction-to-azure-cosmos-db-sql-api/3-how-does-work
+
 ## Where You Used?:
 ## Where it can be used?:
 
