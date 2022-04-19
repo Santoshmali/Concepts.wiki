@@ -79,6 +79,8 @@ https://azure.microsoft.com/en-us/services/cosmos-db/#overview
 
 https://docs.microsoft.com/en-us/learn/modules/introduction-to-azure-cosmos-db-sql-api/3-how-does-work
 
+https://docs.microsoft.com/en-us/azure/cosmos-db/partitioning-overview
+
 ## Where You Used?:
 ## Where it can be used?:
 
