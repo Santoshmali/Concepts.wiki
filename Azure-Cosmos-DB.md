@@ -26,7 +26,7 @@ An Azure Cosmos DB SQL API account is composed of a basic hierarchy of resources
 * One or more containers
 * Many items
 
-
+![https://github.com/Santoshmali/Concepts/blob/main/cosmos_db_resources.png](https://github.com/Santoshmali/Concepts/blob/main/cosmos_db_resources.png)
 
 https://azure.microsoft.com/en-us/services/cosmos-db/developer-resources
 
