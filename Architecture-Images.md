@@ -20,7 +20,7 @@ https://docs.microsoft.com/en-us/azure/architecture/
 
 #
 
-https://github.com/Santoshmali/Concepts/blob/main/shopping_architecture.png
+![https://github.com/Santoshmali/Concepts/blob/main/shopping_architecture.png](https://github.com/Santoshmali/Concepts/blob/main/shopping_architecture.png)
 
 #
 
