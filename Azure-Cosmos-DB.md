@@ -1,0 +1,29 @@
+
+## NoSQL database
+
+NoSQL databases generally do not enforce relational constraints or put locks on data, making writes fast. They are also often designed for horizontally scale via sharding or partitioning, which allows them to maintain high-performance regardless of size.
+
+While there are many NoSQL data models, four broad data model families are commonly used when modeling data in a NoSQL database:
+
+* Documents
+* Key-Value
+* Graph
+* Column Family
+
+![https://github.com/Santoshmali/Concepts/blob/main/no_sql_datamodels.png](https://github.com/Santoshmali/Concepts/blob/main/no_sql_datamodels.png)
+
+
+# Azure Cosmos DB
+
+Azure Cosmos DB is a **fast** and **fully** managed **NoSQL database service** for modern app development. 
+
+https://azure.microsoft.com/en-us/services/cosmos-db/developer-resources
+
+https://azure.microsoft.com/en-us/services/cosmos-db/#overview
+
+https://docs.microsoft.com/en-us/learn/modules/introduction-to-azure-cosmos-db-sql-api/3-how-does-work
+
+https://docs.microsoft.com/en-us/azure/cosmos-db/partitioning-overview
+
+## Where You Used?:
+## Where it can be used?:
