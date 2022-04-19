@@ -44,5 +44,7 @@ https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/4-exe
 
 https://docs.microsoft.com/en-us/learn/modules/use-azure-cosmos-db-sql-api-sdk/7-exercise-connect-to
 
+https://docs.microsoft.com/en-us/learn/modules/configure-azure-cosmos-db-sql-api-sdk/2-enable-offline-development
+
 ## Where You Used?:
 ## Where it can be used?:
