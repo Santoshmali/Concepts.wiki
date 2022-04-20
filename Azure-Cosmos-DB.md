@@ -54,19 +54,6 @@ https://docs.microsoft.com/en-us/azure/cosmos-db/sql/sql-api-dotnet-application
 
 https://github.com/Azure/azure-cosmos-dotnet-v3/tree/master/Microsoft.Azure.Cosmos.Samples
 
+![image](https://user-images.githubusercontent.com/1880347/164171806-e4bed8fc-1f43-4c07-84a2-7867e20fa58b.png)
 
-Microsoft.Azure.Cosmos.CosmosClient dbClient = new Microsoft.Azure.Cosmos.CosmosClient(account, key);
 
-this._container = dbClient.GetContainer(databaseName, containerName);
-        
-//Add
-await this._container.CreateItemAsync<Item>(item, new PartitionKey(item.Id));
-        
-//Delete
-await this._container.DeleteItemAsync<Item>(id, new PartitionKey(id));
-        
-//Get
-await this._container.ReadItemAsync<Item>(id, new PartitionKey(id));
-        
-//Update
-this._container.UpsertItemAsync<Item>(item, new PartitionKey(id));
