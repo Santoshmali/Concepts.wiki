@@ -48,6 +48,10 @@ https://docs.microsoft.com/en-us/learn/modules/configure-azure-cosmos-db-sql-api
 
 https://docs.microsoft.com/en-us/azure/cosmos-db/sql/sql-api-dotnet-application
 
+**Sample Code**
+
+https://github.com/Azure/azure-cosmos-dotnet-v3/tree/master/Microsoft.Azure.Cosmos.Samples
+
 
 
 ## Where You Used?:
