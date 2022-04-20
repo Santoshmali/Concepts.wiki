@@ -38,6 +38,8 @@ https://docs.microsoft.com/en-us/azure/cosmos-db/partitioning-overview
 
 https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/2-explore-resources
 
+https://docs.microsoft.com/en-us/azure/cosmos-db/
+
 **LAB** 
 
 https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/4-exercise-create-account
