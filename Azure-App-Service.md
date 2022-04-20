@@ -8,11 +8,11 @@ Some of the most prominent services are:
 
 * Azure Virtual Machines
 * Azure Container Instances
-* Azure App Service
+* **Azure App Service**
 * Azure Functions (or serverless computing)
 
 
-* Azure App Service
+# Azure App Service
 
 https://docs.microsoft.com/en-in/azure/app-service/
 
