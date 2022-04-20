@@ -8,3 +8,6 @@ Azure App Service is an **HTTP-based service for hosting** web applications, RES
 
 It also provides security, load balancing, autoscaling, and automated management. You can also take advantage of its DevOps capabilities, such as continuous deployment from Azure DevOps, GitHub, Docker Hub, and other sources, package management, staging environments, custom domain, and TLS/SSL certificates 
 
+Azure offers a **number of ways** to **host your application** code. The term **compute refers to the hosting model for the computing resources that your application runs on** . The following flowchart will help you to choose a compute service for your application.
+
+![image](https://user-images.githubusercontent.com/1880347/164216040-7c1fb449-e383-4841-b57b-1775f14b153b.png)
