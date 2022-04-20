@@ -46,5 +46,9 @@ https://docs.microsoft.com/en-us/learn/modules/use-azure-cosmos-db-sql-api-sdk/7
 
 https://docs.microsoft.com/en-us/learn/modules/configure-azure-cosmos-db-sql-api-sdk/2-enable-offline-development
 
+https://docs.microsoft.com/en-us/azure/cosmos-db/sql/sql-api-dotnet-application
+
+
+
 ## Where You Used?:
 ## Where it can be used?:
