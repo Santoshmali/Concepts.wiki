@@ -48,11 +48,12 @@ https://docs.microsoft.com/en-us/learn/modules/use-azure-cosmos-db-sql-api-sdk/7
 
 https://docs.microsoft.com/en-us/learn/modules/configure-azure-cosmos-db-sql-api-sdk/2-enable-offline-development
 
-https://docs.microsoft.com/en-us/azure/cosmos-db/sql/sql-api-dotnet-application
 
 **Sample Code**
 
 https://github.com/Azure/azure-cosmos-dotnet-v3/tree/master/Microsoft.Azure.Cosmos.Samples
+
+https://docs.microsoft.com/en-us/azure/cosmos-db/sql/sql-api-dotnet-application
 
 ![image](https://user-images.githubusercontent.com/1880347/164171806-e4bed8fc-1f43-4c07-84a2-7867e20fa58b.png)
 
