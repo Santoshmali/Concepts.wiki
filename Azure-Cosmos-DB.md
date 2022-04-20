@@ -40,6 +40,8 @@ https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/2-exp
 
 https://docs.microsoft.com/en-us/azure/cosmos-db/
 
+https://docs.microsoft.com/en-us/learn/modules/explore-azure-cosmos-db/1-introduction
+
 **LAB** 
 
 https://docs.microsoft.com/en-us/learn/modules/try-azure-cosmos-db-sql-api/4-exercise-create-account
