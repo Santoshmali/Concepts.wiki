@@ -1,3 +1,19 @@
+# Azure compute services
+
+https://docs.microsoft.com/en-us/learn/modules/azure-compute-fundamentals/overview
+
+Azure compute is an on-demand computing service for running cloud-based applications. It provides computing resources such as disks, processors, memory, networking, and operating systems. 
+
+Some of the most prominent services are:
+
+* Azure Virtual Machines
+* Azure Container Instances
+* Azure App Service
+* Azure Functions (or serverless computing)
+
+
+* Azure App Service
+
 https://docs.microsoft.com/en-in/azure/app-service/
 
 # 
