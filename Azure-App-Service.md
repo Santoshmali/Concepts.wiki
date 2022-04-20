@@ -6,7 +6,10 @@ App Service is a **managed hosting service** for web apps and mobile back-ends. 
 
 Azure App Service is an **HTTP-based service for hosting** web applications, REST APIs, and mobile back ends.
 
-It also provides security, load balancing, autoscaling, and automated management. You can also take advantage of its DevOps capabilities, such as continuous deployment from Azure DevOps, GitHub, Docker Hub, and other sources, package management, staging environments, custom domain, and TLS/SSL certificates 
+It also provides security, load balancing, autoscaling, and automated management. You can also take advantage of its DevOps capabilities, such as continuous deployment from Azure DevOps, GitHub, Docker Hub, and other sources, package management, staging environments, custom domain, and TLS/SSL certificates.
+
+
+https://docs.microsoft.com/en-us/azure/app-service/quickstart-dotnetcore 
 
 Azure offers a **number of ways** to **host your application** code. The term **compute refers to the hosting model for the computing resources that your application runs on** . The following flowchart will help you to choose a compute service for your application.
 
