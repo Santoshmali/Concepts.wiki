@@ -22,6 +22,8 @@ https://docs.microsoft.com/en-us/learn/paths/az-900-describe-core-azure-services
 
 ![image](https://user-images.githubusercontent.com/1880347/164383435-acccc94a-7682-4e05-89a9-091eb7251554.png)
 
+![image](https://user-images.githubusercontent.com/1880347/164383682-1a988cfe-b11a-4ad3-89ec-408c533b963e.png)
+
 
 
 
