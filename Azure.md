@@ -10,6 +10,12 @@ https://docs.microsoft.com/en-us/learn/paths/az-900-describe-core-azure-services
 
 ![image](https://user-images.githubusercontent.com/1880347/164381948-6e7076ac-ca40-4b42-90c5-f6dc9e909d06.png)
 
+![image](https://user-images.githubusercontent.com/1880347/164457343-e419ac26-ada4-4975-b65b-5fe4fc2600bc.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164457407-df34afa4-29b6-4037-99fd-63bbf6a6bf67.png)
+
+![](https://github.com/Santoshmali/Concepts/blob/main/azure_networking.png)
+
 #
 
 ![image](https://user-images.githubusercontent.com/1880347/164382335-68f9d172-a3bd-45c5-b70b-7dd14a8d94ca.png)
