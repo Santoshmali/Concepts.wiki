@@ -16,6 +16,26 @@ https://docs.microsoft.com/en-us/learn/paths/az-900-describe-core-azure-services
 
 ![](https://github.com/Santoshmali/Concepts/blob/main/azure_networking.png)
 
+![image](https://user-images.githubusercontent.com/1880347/164458187-165934c8-4eb8-49fb-96c2-1191d89d5258.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458250-4fdb6d28-9528-489a-b703-34aff24b59ba.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458384-6a12171d-1de0-4f51-a663-4c2fa76c0a22.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458432-8110e02e-0911-4810-84d9-92ab3dc767a2.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458504-c10dafe2-cc68-4889-9389-291749d9b6f5.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458632-3448e65d-19b6-435f-aba7-152d4a09b5aa.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458781-699e93e0-1102-47d0-8e79-dfb06ab620dc.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458855-2071a06f-6491-4a31-b1cc-7d0af504fee2.png)
+
+![image](https://user-images.githubusercontent.com/1880347/164458974-8f86eabe-0eb3-407a-8593-bc916369596f.png)
+
+
+
 #
 
 ![image](https://user-images.githubusercontent.com/1880347/164382335-68f9d172-a3bd-45c5-b70b-7dd14a8d94ca.png)
