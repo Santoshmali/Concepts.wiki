@@ -97,6 +97,10 @@ Governance strategy
 #
 ![image](https://user-images.githubusercontent.com/1880347/164616683-aa3e665e-db95-4fe9-8efb-2701340fb63d.png)
 ![image](https://user-images.githubusercontent.com/1880347/164617111-d7f34a11-c407-49e7-91c0-95e8ef3424a9.png)
+![image](https://user-images.githubusercontent.com/1880347/164617305-ee6b2f76-32b1-4023-83c5-a16dd1c13901.png)
+
+
+#
 
 
 
