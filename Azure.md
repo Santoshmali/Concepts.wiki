@@ -77,11 +77,11 @@ https://docs.microsoft.com/en-us/learn/paths/az-900-describe-core-azure-services
 ![image](https://user-images.githubusercontent.com/1880347/164456981-252fd6f9-096d-4680-a549-41bf65bfec07.png)
 
 #
-
+**Protect against security threats**
 ![image](https://user-images.githubusercontent.com/1880347/164609591-1c6c696b-e89b-4e6a-ad85-58261617e1b2.png)
 
 #
-
+**Secure network connectivity**
 ![image](https://user-images.githubusercontent.com/1880347/164609828-38d7cb17-06f4-420b-ad50-dea9a81c1ecc.png)
 
 
