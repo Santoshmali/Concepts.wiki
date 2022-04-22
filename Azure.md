@@ -85,6 +85,12 @@ https://docs.microsoft.com/en-us/learn/paths/az-900-describe-core-azure-services
 ![image](https://user-images.githubusercontent.com/1880347/164609828-38d7cb17-06f4-420b-ad50-dea9a81c1ecc.png)
 
 
+#
+**Azure identity services**
+![image](https://user-images.githubusercontent.com/1880347/164610342-58298fa1-571c-46e9-bba6-d744e3bb0702.png)
+
+#
+
 
 
 
