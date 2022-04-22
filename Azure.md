@@ -90,6 +90,15 @@ https://docs.microsoft.com/en-us/learn/paths/az-900-describe-core-azure-services
 ![image](https://user-images.githubusercontent.com/1880347/164610342-58298fa1-571c-46e9-bba6-d744e3bb0702.png)
 
 #
+Governance strategy
+![image](https://user-images.githubusercontent.com/1880347/164610943-b7a00846-a6a2-4c30-8d0f-3784152b90c5.png)
+
+
+#
+![image](https://user-images.githubusercontent.com/1880347/164616683-aa3e665e-db95-4fe9-8efb-2701340fb63d.png)
+![image](https://user-images.githubusercontent.com/1880347/164617111-d7f34a11-c407-49e7-91c0-95e8ef3424a9.png)
+
+
 
 
 
