@@ -1,6 +1,3 @@
-Microservices:
-
-[Azure Reference links](https://docs.microsoft.com/en-us/search/?terms=microservice&category=Learn)
 
 https://docs.microsoft.com/en-us/azure/api-management/import-and-publish
 
