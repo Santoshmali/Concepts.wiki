@@ -1,3 +1,6 @@
+### 1. Daily Standup meeting:
+> > > What I worked yesterday, what I will be working today, any blocker/ impediments  
+
 ### 1. Backlog Grooming/ Backlog refinement:
 > > > Business analyst or Product owner explains story, then if team has any questions then we ask there itself 
 
@@ -9,5 +12,7 @@
 
 ### 4. Retrospective meeting:
 > > > Team discuss on "What Went Well", "What did not went well", "What should stop doing", "Action items"
+
+
 
  
