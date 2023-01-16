@@ -10,7 +10,7 @@
 
 **Architecture style**: Microservices
 
-![https://github.com/Santoshmali/Concepts/blob/main/documentprocessing.png](https://github.com/Santoshmali/Concepts/blob/main/documentprocessing.png)
+![documentprocessing drawio](https://user-images.githubusercontent.com/1880347/212711697-d71a9218-5d9f-464e-b6b2-1f75a8796130.png)
 
 ***
 
@@ -18,7 +18,7 @@
 
 **Architecture style**: N-Tier
 
-![https://github.com/Santoshmali/Concepts/blob/main/rebalancer.png](https://github.com/Santoshmali/Concepts/blob/main/rebalancer.png)
+![fanout drawio](https://user-images.githubusercontent.com/1880347/212711587-8bcf6736-faa8-40b6-b480-9a8665275aeb.png)
 
 
 
