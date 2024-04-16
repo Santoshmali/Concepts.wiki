@@ -4,13 +4,9 @@ AI - Artificial Intelligence
 
 **Key workloads**:
 * **Machine Learning** - Is the way we teach software to make predictions and prepare conclusion.
-> > Supervised machine learning 
-	> > > Regression 
-	> > > Classification 
-		> > > > Binary classification
-		> > > > Multiclass classification
-> > Unsupervised machine learning
-	Clustering
+https://learn.microsoft.com/en-us/training/modules/fundamentals-machine-learning/3-types-of-machine-learning
+![image](https://github.com/Santoshmali/Concepts/assets/1880347/58021751-fd12-4916-8857-c24477d97dae)
+
 * **Anomaly detection** - It detects errors or unusual activities in a system.
 * **Computer vision** - It interpret the images, videos.
 * **Natural Language Processing** - It Interpret written or spoken language. Text to audio, audio to text, one language to another language etc.
