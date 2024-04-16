@@ -5,11 +5,11 @@ AI - Artificial Intelligence
 **Key workloads**:
 * **Machine Learning** - Is the way we teach software to make predictions and prepare conclusion.
 > > Supervised machine learning 
-	Regression 
-	Classification 
-		Binary classification
-		Multiclass classification
-Unsupervised machine learning
+	> > > Regression 
+	> > > Classification 
+		> > > > Binary classification
+		> > > > Multiclass classification
+> > Unsupervised machine learning
 	Clustering
 * **Anomaly detection** - It detects errors or unusual activities in a system.
 * **Computer vision** - It interpret the images, videos.
