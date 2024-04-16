@@ -14,6 +14,8 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-machine-learning
   * Optical character recognition (OCR)
 
 https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/3-understand-computer-vision
+![image](https://github.com/Santoshmali/Concepts/assets/1880347/5fafe347-7952-4c61-bea6-03806e5c34d6)
+
 
 * **Natural Language Processing** - It Interpret written or spoken language. Text to audio, audio to text, one language to another language etc.
 * **Knowledge Mining** - Extract information from huge unstructured data and make searchable.
