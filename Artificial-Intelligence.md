@@ -1,6 +1,10 @@
-AI - Artificial Intelligence 
+**AI - Artificial Intelligence **
 * Is a software that imitates human behavior and capabilities.
 * Is processing data in a way that is inspired by human brain.
+
+**Generative AI **
+* is a specific subset of AI that focuses on creating new content rather than simply analyzing data or making decisions based on existing data (Example ChatGPT). 
+* Generative AI algorithms are designed to generate new content, such as images, text, music, or even entire pieces of software code, based on patterns learned from existing data.
 
 **Key workloads**:
 * **Machine Learning** - Is the way we teach software to make predictions and prepare conclusion.
