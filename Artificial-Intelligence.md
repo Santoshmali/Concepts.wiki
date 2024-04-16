@@ -9,9 +9,9 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-machine-learning
 
 * **Anomaly detection** - It detects errors or unusual activities in a system.
 * **Computer vision** - It interpret the images, videos.
- * Image Analysis
- * Face detection, analysis, and recognition
- * Optical character recognition (OCR)
+  * Image Analysis
+  * Face detection, analysis, and recognition
+  * Optical character recognition (OCR)
 
 https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/3-understand-computer-vision
 
