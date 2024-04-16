@@ -24,6 +24,10 @@ https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/3
 * is a specific subset of AI that **focuses on creating new content rather than simply analyzing data or making decisions** based on existing data (Example ChatGPT). 
 * Generative AI algorithms are designed to generate new content, such as images, text, music, or even entire pieces of software code, based on patterns learned from existing data.
 
+
+***
+
+
 **LLM - Large Language Model**
 * is a type of artificial intelligence **model designed to understand and generate human-like text based on the input it receives**. 
 * These models are trained on vast amounts of text data and use sophisticated algorithms to learn patterns and relationships within the language.
