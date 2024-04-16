@@ -20,12 +20,13 @@ https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/3
 * **Natural Language Processing** - It Interpret written or spoken language. Text to audio, audio to text, one language to another language etc.
 * **Knowledge Mining** - Extract information from huge unstructured data and make searchable.
 
+
+***
+
+
 **Generative AI**
 * is a specific subset of AI that **focuses on creating new content rather than simply analyzing data or making decisions** based on existing data (Example ChatGPT). 
 * Generative AI algorithms are designed to generate new content, such as images, text, music, or even entire pieces of software code, based on patterns learned from existing data.
-
-
-***
 
 
 **LLM - Large Language Model**
