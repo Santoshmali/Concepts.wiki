@@ -1,5 +1,8 @@
 ### Before writing any code, you need a **bird's eye view** of the system that you are creating.
 
+***
+
+
 [https://docs.microsoft.com/en-us/azure/architecture/microservices/](https://docs.microsoft.com/en-us/azure/architecture/microservices/)
 
 ![https://github.com/Santoshmali/Concepts/blob/main/microservices1.png](https://github.com/Santoshmali/Concepts/blob/main/microservices1.png)
