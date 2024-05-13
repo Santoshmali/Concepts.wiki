@@ -35,3 +35,5 @@
 https://github.com/Azure-Samples/saga-orchestration-serverless
 
 https://learn.microsoft.com/en-us/dotnet/architecture/cloud-native/distributed-data
+
+https://learn.microsoft.com/en-us/dotnet/architecture/cloud-native/introduction
