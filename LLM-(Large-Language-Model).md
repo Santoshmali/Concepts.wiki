@@ -4,11 +4,11 @@
 **LLM** is a program/software that can recognize and generate text. 
 
 Examples: 
-*  	ChatGPT (from OpenAI)
-*  	Llama (from Meta)
-*  	Bard (from Google)
-*  	Copilot (from GitHub)
-*  	Bing Chat (from Microsoft)
+*  	**ChatGPT** (from OpenAI)
+*  	**Llama** (from Meta)
+*  	**Bard** (from Google)
+*  	**Copilot** (from GitHub)
+*  	**Bing Chat** (from Microsoft)
 
 **Generative AI** is a program/software that can produce text, images, computer code, and audiovisual content in response to questions (prompts).
 
@@ -18,9 +18,9 @@ Examples:
 
 ### What does it internally use?
 	
-* LLM is built on Machine Learning which is deep learning. 
-* In order to enable this type of deep learning, LLMs are built on neural networks.
-* Modern generative AI models use a specific kind of neural network called transformers.
+* LLM is built on **Machine Learning** which is **deep learning**. 
+* In order to enable this type of deep learning, LLMs are built on **neural networks.**
+* Modern generative AI models use a specific kind of neural network called **transformers.**
 * LLMs are trained on huge sets of data that is why it's named as "large." 
 * Any large, complex data set can be used to train LLMs, including programming languages.
 
@@ -34,7 +34,7 @@ Example:
 * An image generator might be trained on millions of images.
 * Code generator on billions of lines of code.
 
-This training data is stored in a vector database. Vector databases make it easier for machine learning models to remember previous inputs, allowing machine learning to be used to power search, recommendations, and text generation use-cases. 
+This training data is stored in a **vector database.** Vector databases make it easier for machine learning models to remember previous inputs, allowing machine learning to be used to power search, recommendations, and text generation use-cases. 
 
 ### Where can we use LLM?
 
