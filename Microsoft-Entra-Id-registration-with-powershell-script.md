@@ -1,4 +1,4 @@
-# This is your file that can be invoked by other consumers example registerApi-clients.ps1
+# This is your file that can be invoked by other consumers example registerApi-clients.ps1 (link will also help: https://blog.icewolf.ch/archive/2022/12/02/create-azure-ad-app-registration-with-microsoft-graph-powershell)
 
 param (
     [Parameter(Mandatory = $true)]
