@@ -16,3 +16,22 @@ To ensure quality and reliability of code we use test cases.
 **UI Testing Frameworks**: Selenium
 
 **Continuous Integration/Continuous Deployment Tools**: Azure DevOps, GitHub Actions, Jenkins
+
+------------------
+
+**Software Development Life Cycle (SDLC)**: is a systematic process used in software development to ensure the delivery of high-quality software. 
+
+**Planning**: Define the scope, resources, timeline, and objectives of the project.
+
+**Analysis**: Analyze requirements and establish detailed specifications.
+
+**Design**: Design the architecture and components of the software based on requirements.
+
+**Implementation (Development)**: Write and test the code according to the design specifications.
+
+**Testing**: Verify that the software meets the requirements and is free of defects.
+
+**Deployment**: Release the software to the production environment and make it available to users.
+
+**Maintenance**: Provide ongoing support and updates to ensure the software remains functional and relevant.
+
