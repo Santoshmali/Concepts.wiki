@@ -35,3 +35,7 @@ To ensure quality and reliability of code we use test cases.
 
 **Maintenance**: Provide ongoing support and updates to ensure the software remains functional and relevant.
 
+**Scrum is one way to implement Agile principles**
+
+--------
+
