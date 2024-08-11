@@ -39,3 +39,18 @@ To ensure quality and reliability of code we use test cases.
 
 --------
 
+**REST (Representational State Transfer)** is an architectural style for designing networked applications, particularly web services.
+
+**Statelessness**: Each request is independent and contains all necessary information.
+
+**Client-Server Architecture**: Separation of client and server roles.
+
+**Uniform Interface**: Consistent use of HTTP methods and resource identification.
+
+**Layered System**: Use of intermediary layers to enhance scalability and security.
+
+**Cacheability**: Responses can be cached to improve performance.
+
+----------
+
+
