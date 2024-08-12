@@ -10,85 +10,102 @@
 ### Automated testing:
 To ensure quality and reliability of code we use test cases. 
 
-**Regression Testing**: Automated tests can easily check if new changes have broken existing functionality.
+* **Regression Testing**: Automated tests can easily check if new changes have broken existing functionality.
 
-**Continuous Integration/Continuous Deployment (CI/CD)**: Automated tests are integral to CI/CD pipelines, ensuring that code is tested before it is deployed.
+* **Continuous Integration/Continuous Deployment (CI/CD)**: Automated tests are integral to CI/CD pipelines, ensuring that code is tested before it is deployed.
 
 ### Tools for Automated Testing in C#
 
-**Unit Testing Frameworks**: NUnit, xUnit, MSTest
+* **Unit Testing Frameworks**: NUnit, xUnit, MSTest
 
-**Mocking Frameworks**: Moq, NSubstitute
+* **Mocking Frameworks**: Moq, NSubstitute
 
-**Code Coverage Tools**: Visual Studio Code Coverage, Coverlet
+* **Code Coverage Tools**: Visual Studio Code Coverage, Coverlet
 
-**UI Testing Frameworks**: Selenium
+* **UI Testing Frameworks**: Selenium
 
-**Continuous Integration/Continuous Deployment Tools**: Azure DevOps, GitHub Actions, Jenkins
+* **Continuous Integration/Continuous Deployment Tools**: Azure DevOps, GitHub Actions, Jenkins
 
 ------------------
 
 **Software Development Life Cycle (SDLC)**: is a systematic process used in software development to ensure the delivery of high-quality software. 
 
-**Planning**: Define the scope, resources, timeline, and objectives of the project.
+* **Planning**: Define the scope, resources, timeline, and objectives of the project.
 
-**Analysis**: Analyze requirements and establish detailed specifications.
+* **Analysis**: Analyze requirements and establish detailed specifications.
 
-**Design**: Design the architecture and components of the software based on requirements.
+* **Design**: Design the architecture and components of the software based on requirements.
 
-**Implementation (Development)**: Write and test the code according to the design specifications.
+* **Implementation (Development)**: Write and test the code according to the design specifications.
 
-**Testing**: Verify that the software meets the requirements and is free of defects.
+* **Testing**: Verify that the software meets the requirements and is free of defects.
 
-**Deployment**: Release the software to the production environment and make it available to users.
+* **Deployment**: Release the software to the production environment and make it available to users.
 
-**Maintenance**: Provide ongoing support and updates to ensure the software remains functional and relevant.
+* **Maintenance**: Provide ongoing support and updates to ensure the software remains functional and relevant.
 
-**Scrum is one way to implement Agile principles**
+* **Scrum is one way to implement Agile principles**
 
 --------
 
 **REST (Representational State Transfer)** is an architectural style for designing networked applications, particularly web services.
 
-**Statelessness**: Each request is independent and contains all necessary information.
+* **Statelessness**: Each request is independent and contains all necessary information.
 
-**Client-Server Architecture**: Separation of client and server roles.
+* **Client-Server Architecture**: Separation of client and server roles.
 
-**Uniform Interface**: Consistent use of HTTP methods and resource identification.
+* **Uniform Interface**: Consistent use of HTTP methods and resource identification.
 
-**Layered System**: Use of intermediary layers to enhance scalability and security.
+* **Layered System**: Use of intermediary layers to enhance scalability and security.
 
-**Cacheability**: Responses can be cached to improve performance.
+* **Cacheability**: Responses can be cached to improve performance.
 
 ----------
 
 **Large scale software systems**: involves addressing a range of challenges in that include scalability, maintainability, reliability, and performance.
 
-**Microservice Architecture**: Easier to scale, allows to use different technologies within the same application.
+* **Microservice Architecture**: Easier to scale, allows to use different technologies within the same application.
 
-**Modular Monolith**: Easier to manage than microservices.
+* **Modular Monolith**: Easier to manage than microservices.
 
-**Distributed Systems**: Spreading  system across multiple servers, high availability, can handle large amount of traffic.
+* **Distributed Systems**: Spreading  system across multiple servers, high availability, can handle large amount of traffic.
 
-**Event-Driven Architecture**: Designing the system to respond to events asynchronously, decouples services, improves responsiveness, better suited for real-time applications.
+* **Event-Driven Architecture**: Designing the system to respond to events asynchronously, decouples services, improves responsiveness, better suited for real-time applications.
 
-**Scaling technique**s: Horizontal scaling, vertical scaling, Caching, Sharding, 
+* **Scaling technique**s: Horizontal scaling, vertical scaling, Caching, Sharding, 
 
-**API Management and Versioning**:
+* **API Management and Versioning**:
 
-**Continuous Integration/Continuous Deployment (CI/CD)**:
+* **Continuous Integration/Continuous Deployment (CI/CD)**:
 
-**Observability and Monitoring: Logging, Metrics, Tracing**:
+* **Observability and Monitoring: Logging, Metrics, Tracing**:
 
-**Security Practices**: Authentication and Authorization, Encryption, Auditing.
+* **Security Practices**: Authentication and Authorization, Encryption, Auditing.
 
-**Fault Tolerance and Resilience**: Circuit breaker, Retries with Exponential Backoff, Failover Strategies.
+* **Fault Tolerance and Resilience**: Circuit breaker, Retries with Exponential Backoff, Failover Strategies.
 
-**DevOps and Automation**: Infrastructure as code, Configuration Management, Containerization.
+* **DevOps and Automation**: Infrastructure as code, Configuration Management, Containerization.
 
-**Data management and Consistency**: 
+* **Data management and Consistency**: 
 
-**Load Testing and performance optimization**: JMeter, 
+* **Load Testing and performance optimization**: JMeter, 
+
+------
+
+**Domain Driven Design**: It Emphasizes the importance of the business domain in design, idea is to create a model of domain.
+
+* **Define the domain**:
+
+* **Create the domain model**:
+
+* **Define the bounded contexts**: The bounded context is a subdomain that has a clear boundary and a consistent meaning
+
+* **Design the aggregates**: The aggregate is a cluster of domain objects that are treated as a unit for data changes and transactions. 
+
+* **Implement the domain services**: The domain service is a class or a function that performs a domain operation that does not belong to any entity or value object. 
+
+
+
 
 
 
