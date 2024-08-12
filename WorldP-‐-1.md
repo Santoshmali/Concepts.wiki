@@ -62,4 +62,33 @@ To ensure quality and reliability of code we use test cases.
 
 ----------
 
+Large scale software systems: involves addressing a range of challenges in that include scalability, maintainability, reliability, and performance.
+
+Microservice Architecture: Easier to scale, allows to use different technologies within the same application.
+
+Modular Monolith: Easier to manage than microservices.
+
+Distributed Systems: Spreading  system across multiple servers, high availability, can handle large amount of traffic.
+
+Event-Driven Architecture: Designing the system to respond to events asynchronously, decouples services, improves responsiveness, better suited for real-time applications.
+
+Scaling techniques: Horizontal scaling, vertical scaling, Caching, Sharding, 
+
+API Management and Versioning
+
+Continuous Integration/Continuous Deployment (CI/CD)
+
+Observability and Monitoring: Logging, Metrics, Tracing
+
+Security Practices: Authentication and Authorization, Encryption, Auditing.
+
+Fault Tolerance and Resilience: Circuit breaker, Retries with Exponential Backoff, Failover Strategies.
+
+DevOps and Automation: Infrastructure as code, Configuration Management, Containerization.
+
+Data management and Consistency: 
+
+Load Testing and performance optimization: JMeter, 
+
+
 
