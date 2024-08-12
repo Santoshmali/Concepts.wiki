@@ -1,3 +1,12 @@
+* Node.JS + TypeScript ecosystem
+* Angular front-end framework will be an add-on.
+* knowledge of best practices, code architectural patterns (Domain Driven Design, Hexagonal Architecture, Model View Controller, etc) and code design principles and patterns (SOLID principles, Observer pattern, Object Relational Mapping, Factory Pattern, Repository Pattern, etc), with demonstrated ability to properly apply them as needed
+* understanding of large scale software systems
+* experience building REST APIs and understands the particularities of building API-first web applications
+* communication skills, both oral and written
+* understanding of Software Development Life Cycle stages and best practices around each stage
+* understanding of automated testing
+
 ### Automated testing:
 To ensure quality and reliability of code we use test cases. 
 
