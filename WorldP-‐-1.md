@@ -68,6 +68,8 @@ To ensure quality and reliability of code we use test cases.
 
 ------
 
+https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures
+
 **Domain Driven Design**: It Emphasizes the importance of the business domain in design, idea is to create a model of domain.
 
 * **Define the domain**:
@@ -75,6 +77,8 @@ To ensure quality and reliability of code we use test cases.
 * **Define the bounded contexts**: The bounded context is a subdomain that has a clear boundary and a consistent meaning
 * **Design the aggregates**: The aggregate is a cluster of domain objects that are treated as a unit for data changes and transactions. 
 * **Implement the domain services**: The domain service is a class or a function that performs a domain operation that does not belong to any entity or value object. 
+
+**Hexagonal architecture**, also known as ports and adapters architecture. 
 
 
 
