@@ -13,4 +13,10 @@ Principle says class should be open for extension and closed for modification. W
 We should be able to use any derived class instead of a parent class that is **derived class must be substitutable for its base class** .
 
 ## I: Interface Segregation Principle (ISP)
+
+* Clients should not be forced to depend on interfaces they do not use.
+* Each interface should have a single responsibility or purpose. For example, instead of having a Worker interface with methods for both work() and eat(), you could have two interfaces: Workable with work() and Eatable with eat().
+
+
+
 ## D: Dependency Inversion Principle (DIP)
