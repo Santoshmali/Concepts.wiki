@@ -97,11 +97,6 @@ https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/comm
 * It is particularly useful when the creation process of an object is complex or involves multiple steps, or when you want to provide a layer of abstraction to hide the instantiation details.
 * By using the Factory Pattern, you can separate the object creation logic from the client code. 
 
-
-
-
-
-
-
-
+**Repository Pattern**:
+* is a design pattern that provides a way to encapsulate the logic required to access data sources, such as databases or web services.
 
