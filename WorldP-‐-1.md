@@ -79,7 +79,11 @@ https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/comm
 * **Implement the domain services**: The domain service is a class or a function that performs a domain operation that does not belong to any entity or value object. 
 
 **Hexagonal architecture**, also known as ports and adapters architecture. 
+* At the core of hexagonal architecture lies an essential principle: isolating the application’s business logic.
+* It is built on the fundamental idea that applications should be driven by both users and programs, batch scripts, or automated tests.
 
+* **MVC architecture** is based on separating components into three distinct layers: the model (which manages data and business logic), the view (which handles the user interface), and the controller (which acts as an intermediary between the model and the view). 
+* Hexagonal architecture, on the other hand, focuses on separating business logic from the rest of the application.
 
 
 
