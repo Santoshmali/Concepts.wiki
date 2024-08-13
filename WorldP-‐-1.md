@@ -84,6 +84,7 @@ https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/comm
 
 * **MVC architecture** is based on separating components into three distinct layers: the model (which manages data and business logic), the view (which handles the user interface), and the controller (which acts as an intermediary between the model and the view). 
 * Hexagonal architecture, on the other hand, focuses on separating business logic from the rest of the application.
+* Clean Architecture can be used to structure an entire application, while hexagonal architecture can be used to specifically isolate business logic.
 
 
 
