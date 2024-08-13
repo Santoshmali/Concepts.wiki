@@ -20,3 +20,5 @@ We should be able to use any derived class instead of a parent class that is **d
 
 
 ## D: Dependency Inversion Principle (DIP)
+
+High-level modules should not depend on low-level modules. Both should depend on abstractions.
