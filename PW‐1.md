@@ -86,6 +86,21 @@ https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/comm
 * Hexagonal architecture, on the other hand, focuses on separating business logic from the rest of the application.
 * Clean Architecture can be used to structure an entire application, while hexagonal architecture can be used to specifically isolate business logic.
 
+-------------
+
+**Observer pattern**: 
+* This pattern is useful when a change in one object (the subject) should be reflected in other dependent objects (observers), without the subject needing to know the specifics of the observers.
+* In C#, the Observer pattern can be implemented using events and delegates
+
+**Factory Pattern**:
+* is a creational design pattern that provides a way to create objects without specifying the exact class of object that will be created. 
+* It is particularly useful when the creation process of an object is complex or involves multiple steps, or when you want to provide a layer of abstraction to hide the instantiation details.
+* By using the Factory Pattern, you can separate the object creation logic from the client code. 
+
+
+
+
+
 
 
 
