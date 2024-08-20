@@ -14,6 +14,7 @@
 * QlikSense 
 * KNIME
 -----
-**Azure Databricks** is a cloud service that provides a scalable platform for data analytics using Apache Spark.
-
+**Azure Databricks** 
+* It is a cloud service that provides a scalable platform for data analytics using Apache Spark.
+* Azure Databricks is a unified, open analytics platform for building, deploying, sharing, and maintaining enterprise-grade data, analytics, and AI solutions at scale.
 
