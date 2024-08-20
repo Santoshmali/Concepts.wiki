@@ -20,3 +20,5 @@
 
 https://learn.microsoft.com/en-us/training/modules/explore-azure-databricks/04-key-concepts
 
+https://microsoftlearning.github.io/mslearn-databricks/Instructions/Exercises/LA-01-Explore-Azure-Databricks.html
+
