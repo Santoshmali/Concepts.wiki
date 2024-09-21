@@ -20,3 +20,8 @@
     - Document database
     - Column family database
     - Graph database
+
+**Key job roles that deal with data**
+* Database administrators
+* Data engineers
+* Data analysts
