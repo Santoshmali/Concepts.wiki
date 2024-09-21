@@ -25,3 +25,15 @@
 * Database administrators
 * Data engineers
 * Data analysts
+
+**Commonly used cloud services for data**
+* Azure SQL
+* Azure CosmosDb
+* Azure Storage
+* Azure Data Factory
+* Microsoft Fabric
+* Azure Databricks
+* Azure Stream Analytics
+* Azure Data Explorer
+* Microsoft Purview
+
