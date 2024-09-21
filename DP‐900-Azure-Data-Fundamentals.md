@@ -1,7 +1,7 @@
 **Classify data as**
-1. structured, 
-1. semi-structured, or 
-1. unstructured.
+- structured, 
+- semi-structured, or 
+- unstructured.
 
 
 **Categories of data store in common use**
@@ -16,7 +16,7 @@
 - **Databases**
   - Relational database
   - Non-relational database
-  - Key-value database
-  - Document database
-  - Column family database
-  - Graph database
+    - Key-value database
+    - Document database
+    - Column family database
+    - Graph database
