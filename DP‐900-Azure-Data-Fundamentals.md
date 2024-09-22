@@ -42,6 +42,8 @@
 * **Data Lake** - A storage system that holds vast amounts of raw data in its native format.
 * **Data Warehouse** - A centralized repository that stores structured data that has been processed and organized for analysis.
 * **Data Lakehouse** - A hybrid approach that combines features of both data lakes and data warehouses.
+* **Delta Lake** - Is storage layer that enhances data lakes by adding features like ACID transactions, schema enforcement, and data versioning.
+* **Databricks** - Databricks is a cloud-based platform that provides tools for data engineering, data science, and machine learning.
 
 
 
