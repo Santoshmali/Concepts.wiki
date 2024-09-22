@@ -37,3 +37,12 @@
 * Azure Data Explorer
 * Microsoft Purview
 
+
+**Terms**:
+* **Data Lake** - A storage system that holds vast amounts of raw data in its native format.
+* **Data Warehouse** - A centralized repository that stores structured data that has been processed and organized for analysis.
+* **Data Lakehouse** - A hybrid approach that combines features of both data lakes and data warehouses.
+
+
+
+
