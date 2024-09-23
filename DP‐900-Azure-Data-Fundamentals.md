@@ -45,6 +45,12 @@
 * **Delta Lake** - Is storage layer that enhances data lakes by adding features like ACID transactions, schema enforcement, and data versioning.
 * **Databricks** - Databricks is a cloud-based platform that provides tools for data engineering, data science, and machine learning.
 
+**Data analytics types**:
+* **Descriptive**, to answer the question: **What’s happening?**
+* **Diagnostic**, to answer the question: **Why’s happening?**
+* **Predictive**, to answer the question: **What will happen?**
+* **Prescriptive**, to answer the question: **What actions should we take?**
+
 
 
 
