@@ -51,6 +51,24 @@
 * **Predictive**, to answer the question: **What will happen?**
 * **Prescriptive**, to answer the question: **What actions should we take?**
 
+**Data Definition Language (DDL)**: statements defines data structures.
+* ALTER
+* Collations
+* CREATE
+* DROP
+* DISABLE TRIGGER
+* ENABLE TRIGGER
+* RENAME
+* UPDATE STATISTICS
+* TRUNCATE TABLE
+
+**Data Manipulation Language (DML)**: affect the information stored in the database.
+* BULK INSERT
+* DELETE
+* INSERT
+* SELECT
+* UPDATE
+* MERGE
 
 
 
