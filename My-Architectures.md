@@ -33,4 +33,9 @@
 
 https://app.diagrams.net/
 
+# Multiple applications
+This architecture uses a single topic to broadcast messages and subscriptions with filters to route messages to each application’s queue. Azure Functions then process messages independently. This keeps the system clean, scalable, and easy to manage.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f3d20ee3-77b9-412e-b2a7-ceb0097df6a1" />
+
 
