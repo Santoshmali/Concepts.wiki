@@ -1,3 +1,14 @@
+# MFE Platform
+
+**Architecture style**: Micro Services
+
+![alt](https://github.com/Santoshmali/Concepts/blob/main/taxx.drawio.png)
+
+- C# .NET 8/10
+- Azure Cosmos DB, Mongo API, No SQL API
+- Microsoft Entra, FrontDoor, Service Bus, KeyVault, App Configuration, App Service, Storage Account, APIM, App Insights
+
+
 # Assets Processing
 
 **Architecture style**: N-Layered
